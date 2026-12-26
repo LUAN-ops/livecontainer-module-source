@@ -20,6 +20,7 @@
 | 模块 | 版本 | 星星 | 类型 | 下载 | 项目 |
 |---|---|---|---|---|---|
 | LCAnimeTheme | 1.4.4 | ★68 | dylib | [下载](https://github.com/123huaiyy/LCAnimeTheme/releases/download/v1.4.4/LCAnimeTheme.dylib) | [GitHub](https://github.com/123huaiyy/LCAnimeTheme) |
+| LCSwitcher | 1.3.6 | ★52 | dylib | [下载](https://github.com/oilycn/LCSwitcher/releases/download/v1.3.6/LCSwitcher.dylib) | [GitHub](https://github.com/oilycn/LCSwitcher) |
 
 ## 去广告
 
@@ -38,3 +39,4 @@
 | 模块 | 版本 | 星星 | 类型 | 下载 | 项目 |
 |---|---|---|---|---|---|
 | LCGridLayout | 0.0.6 | ★140 | dylib | [下载](https://github.com/Kan9e/LCGridLayout/releases/download/v0.0.6/LCGridLayout_v0.0.6.dylib) | [GitHub](https://github.com/Kan9e/LCGridLayout) |
+| LC-Source-Browser | 1.17.0 | ★14 | dylib | [下载](https://github.com/HHYWYH/LC-Source-Browser/releases/download/v1.17.0/LCSourcesPlugin.dylib) | [GitHub](https://github.com/HHYWYH/LC-Source-Browser) |

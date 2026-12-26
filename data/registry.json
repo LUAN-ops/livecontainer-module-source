@@ -7,6 +7,14 @@
     "Kan9e/LCGridLayout": {
       "category": "utility",
       "added": "2026-12-26"
+    },
+    "oilycn/LCSwitcher": {
+      "category": "feature",
+      "added": "2026-12-26"
+    },
+    "HHYWYH/LC-Source-Browser": {
+      "category": "utility",
+      "added": "2026-12-26"
     }
   },
   "rejected": {
@@ -27,6 +35,14 @@
       "date": "2026-12-26"
     },
     "sinceohsix/lcdl-repo": {
+      "reason": "no .dylib/.deb asset in latest release",
+      "date": "2026-12-26"
+    },
+    "mrdrvt99/Altstore-Repository": {
+      "reason": "no .dylib/.deb asset in latest release",
+      "date": "2026-12-26"
+    },
+    "GreenglassT/Graft": {
       "reason": "no .dylib/.deb asset in latest release",
       "date": "2026-12-26"
     }
