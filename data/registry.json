@@ -1,0 +1,34 @@
+{
+  "modules": {
+    "123huaiyy/LCAnimeTheme": {
+      "category": "feature",
+      "added": "2026-12-26"
+    },
+    "Kan9e/LCGridLayout": {
+      "category": "utility",
+      "added": "2026-12-26"
+    }
+  },
+  "rejected": {
+    "claration/impactor": {
+      "reason": "archived or fork",
+      "date": "2026-12-26"
+    },
+    "123huaiyy/LiveContainer-Ultimate": {
+      "reason": "no .dylib/.deb asset in latest release",
+      "date": "2026-12-26"
+    },
+    "mirazbakis/AltLoad": {
+      "reason": "no .dylib/.deb asset in latest release",
+      "date": "2026-12-26"
+    },
+    "Lolendor/LBox": {
+      "reason": "no .dylib/.deb asset in latest release",
+      "date": "2026-12-26"
+    },
+    "sinceohsix/lcdl-repo": {
+      "reason": "no .dylib/.deb asset in latest release",
+      "date": "2026-12-26"
+    }
+  }
+}
