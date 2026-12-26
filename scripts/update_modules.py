@@ -68,7 +68,7 @@ CATEGORY_QUERIES = [
     ("utility", "系统工具", ["topic:livecontainer stars:>50", "ios tweak utility dylib stars:>100"]),
 ]
 
-USER_AGENT = "livecontainer-module-source/1.0 (+https://github.com/LUAN-ops/Luoqian)"
+USER_AGENT = "livecontainer-module-source/1.0 (+https://github.com/LUAN-ops/livecontainer-module-source)"
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
 
 
