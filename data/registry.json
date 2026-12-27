@@ -45,6 +45,30 @@
     "GreenglassT/Graft": {
       "reason": "no .dylib/.deb asset in latest release",
       "date": "2026-12-26"
+    },
+    "LiveContainer/LCTaskForPIDTweak": {
+      "reason": "no .dylib/.deb asset in latest release",
+      "date": "2026-12-27"
+    },
+    "shplash/IPAID": {
+      "reason": "no .dylib/.deb asset in latest release",
+      "date": "2026-12-27"
+    },
+    "cartouche-app/Cartouche": {
+      "reason": "no .dylib/.deb asset in latest release",
+      "date": "2026-12-27"
+    },
+    "StikDebug/altdirect": {
+      "reason": "no .dylib/.deb asset in latest release",
+      "date": "2026-12-27"
+    },
+    "ibuhs/Xenith": {
+      "reason": "no .dylib/.deb asset in latest release",
+      "date": "2026-12-27"
+    },
+    "E5N97/helix": {
+      "reason": "no .dylib/.deb asset in latest release",
+      "date": "2026-12-27"
     }
   }
 }
