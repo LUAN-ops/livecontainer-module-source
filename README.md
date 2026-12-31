@@ -19,7 +19,7 @@
 
 | 模块 | 版本 | 星星 | 类型 | 下载 | 项目 |
 |---|---|---|---|---|---|
-| LCAnimeTheme | 1.4.4 | ★68 | dylib | [下载](https://github.com/123huaiyy/LCAnimeTheme/releases/download/v1.4.4/LCAnimeTheme.dylib) | [GitHub](https://github.com/123huaiyy/LCAnimeTheme) |
+| LCAnimeTheme | 1.4.5 | ★68 | dylib | [下载](https://github.com/123huaiyy/LCAnimeTheme/releases/download/v1.4.5/LCAnimeTheme.dylib) | [GitHub](https://github.com/123huaiyy/LCAnimeTheme) |
 | LCSwitcher | 1.3.6 | ★52 | dylib | [下载](https://github.com/oilycn/LCSwitcher/releases/download/v1.3.6/LCSwitcher.dylib) | [GitHub](https://github.com/oilycn/LCSwitcher) |
 
 ## 去广告
