@@ -13,7 +13,9 @@
 
 ## 界面美化
 
-（暂无，等待自动收录）
+| 模块 | 版本 | 星星 | 类型 | 下载 | 项目 |
+|---|---|---|---|---|---|
+| ZolaRK | 1.5.1 | ★136 | dylib | [下载](https://github.com/FadedRK/ZolaRK/releases/download/v1.5.1/ZolaRK_V1.5.1.dylib) | [GitHub](https://github.com/FadedRK/ZolaRK) |
 
 ## 功能增强
 
